@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:45:53.844Z",
+ "actualizado": "2026-12-05T23:51:24.238Z",
  "total": 70,
  "items": [
   {
@@ -568,7 +568,7 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-11-30T17:45:47.390Z"
+   "d": "2026-11-30T23:51:18.636Z"
   },
   {
    "id": "CxsUHUbNWcI",
@@ -578,16 +578,16 @@
    "r": "La entidad confirmó que uno de los escoltas recibió un disparo en la pierna izquierda y que un acompañante del protegido fue arrollado durante la huida de uno de los atacantes. Ambas personas se recup"
   },
   {
-   "id": "-Lk1fbFz0dA",
-   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
-   "canal": "Noticias Caracol",
-   "d": "2026-11-29T08:48:16.188Z"
-  },
-  {
    "id": "xGlEfsdHbPs",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera | EL TIEMPO",
    "canal": "EL TIEMPO",
    "d": "2026-11-29T01:07:25.581Z"
+  },
+  {
+   "id": "-Lk1fbFz0dA",
+   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
+   "canal": "Noticias Caracol",
+   "d": "2026-11-28T23:51:18.636Z"
   },
   {
    "id": "6KKvNhmwnog",
@@ -649,32 +649,32 @@
   "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 11",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
   "✓ Bing Noticias: UNP escoltas viáticos — 10",
-  "✓ RSS Semana — 0",
-  "✓ RSS El Espectador — 0",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: UNP viáticos — 3",
-  "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP escoltas — 81",
-  "✓ YouTube búsqueda: UNP escoltas — 1 de 18",
-  "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP presupuesto — 18",
+  "✓ RSS Semana — 0",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ RSS El Espectador — 0",
+  "✓ Google Noticias: UNP escoltas — 80",
+  "✓ Google Noticias: UNP presupuesto — 17",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ YouTube @NoticiasRCN — 0",
+  "✓ YouTube @NoticiasCaracol — 0",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 58",
+  "✗ RSS Noticias Caracol — HTTP 404",
+  "✓ YouTube @NoticiasRCN — 0",
+  "✗ YouTube @RevistaSemana — HTTP 404",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✗ YouTube @RevistaSemana — HTTP 500",
-  "✓ YouTube @eltiempo — 0",
   "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 2 de 2",
+  "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
 }
