@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:31:41.417Z",
+ "actualizado": "2026-12-06T22:38:21.057Z",
  "total": 70,
  "items": [
   {
@@ -531,14 +531,6 @@
    "r": "Presidente anuncia revolcón en esquemas de la UNP y advierte: “Aquí se acabó la mafia de los esquemas de protección” &nbsp;&nbsp; LA RAZÓN.CO"
   },
   {
-   "t": "El 45 % de los escoltas de la UNP serán veteranos y retirados de la Fuerza Pública, anuncia el presidente | El Colombiano",
-   "u": "https://www.elcolombiano.com/colombia/de-la-espriella-45-escoltas-unp-veteranos-retirados-fuerza-publica-AC44208769",
-   "f": "El Colombiano",
-   "d": "2026-11-29T15:55:58.000Z",
-   "img": "https://estaticos.elcolombiano.com/binrepository/780x565/0c0/1280d720/none/11101/WRJY/colp-339042-52247049-20261127151339_52254804_20261129085224.webp",
-   "r": "El 45 % de los escoltas de la UNP serán veteranos y retirados de la Fuerza Pública, anuncia el presidente | El Colombiano &nbsp;&nbsp; El Colombiano"
-  },
-  {
    "t": "Una mujer atropellada y asaltantes con antecedentes: nuevos detalles del robo a la UNP",
    "u": "https://www.elespectador.com/bogota/una-mujer-atropellada-y-asaltantes-con-atecedentes-nuevos-detalles-del-robo-a-la-unp/",
    "f": "El Espectador",
@@ -561,6 +553,14 @@
    "d": "2026-11-29T14:53:05.000Z",
    "img": "https://larazon.co/wp-content/uploads/2026/11/933423955_122331700796206391_348851574110053200_n.jpg",
    "r": "La Policía descarta un atentado en la balacera contra un esquema de la UNP en Suba: dos asaltantes muertos y uno capturado &nbsp;&nbsp; LA RAZÓN.CO"
+  },
+  {
+   "t": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección”",
+   "u": "https://www.elpais.com.co/colombia/de-la-espriella-anuncio-mas-retiros-de-servicios-de-la-unp-se-acabo-la-mafia-de-los-esquemas-de-proteccion-2951.html",
+   "f": "El País",
+   "d": "2026-11-29T13:51:51.000Z",
+   "img": "https://www.elpais.com.co/resizer/v2/RGKDUYO4QNHN7GS5H7KJ44DGLQ.jpg?auth=0b615a9a24a9e59705fa406f10873771b31c221e1929a84b7c00177dfc9c9dd9&smart=true&quality=75&width=1280&height=720",
+   "r": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección” &nbsp;&nbsp; El País"
   }
  ],
  "videos": [
@@ -568,7 +568,7 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-01T15:31:38.108Z"
+   "d": "2026-11-30T22:38:16.082Z"
   },
   {
    "id": "CxsUHUbNWcI",
@@ -578,16 +578,16 @@
    "r": "La entidad confirmó que uno de los escoltas recibió un disparo en la pierna izquierda y que un acompañante del protegido fue arrollado durante la huida de uno de los atacantes. Ambas personas se recup"
   },
   {
-   "id": "-Lk1fbFz0dA",
-   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
-   "canal": "Noticias Caracol",
-   "d": "2026-11-29T15:31:38.108Z"
-  },
-  {
    "id": "xGlEfsdHbPs",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera | EL TIEMPO",
    "canal": "EL TIEMPO",
    "d": "2026-11-29T01:07:25.581Z"
+  },
+  {
+   "id": "-Lk1fbFz0dA",
+   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
+   "canal": "Noticias Caracol",
+   "d": "2026-11-28T22:38:16.082Z"
   },
   {
    "id": "6KKvNhmwnog",
@@ -645,35 +645,35 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
-  "✓ RSS Infobae — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 12",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 9",
   "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ Google Noticias: UNP viáticos — 2",
+  "✓ RSS Infobae — 0",
   "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP viáticos — 3",
-  "✓ RSS Semana — 0",
-  "✓ Google Noticias: UNP escoltas — 78",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ RSS El Espectador — 0",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: UNP presupuesto — 12",
+  "✓ Google Noticias: UNP escoltas — 76",
+  "✓ Google Noticias: UNP presupuesto — 13",
+  "✓ RSS Semana — 0",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ YouTube @NoticiasRCN — 0",
+  "✓ RSS El Espectador — 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
   "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 58",
+  "✗ RSS El Colombiano — HTTP 404",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 59",
   "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
+  "✗ RSS La FM — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 1 de 1",
   "✓ Fotos encontradas — 69 de 70"
  ]
