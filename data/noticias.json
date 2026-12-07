@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T04:00:27.068Z",
+ "actualizado": "2026-12-07T15:58:05.193Z",
  "total": 70,
  "items": [
   {
@@ -59,14 +59,6 @@
    "r": "El caricaturista Julio César González perdería su esquema de protección. Sus escoltas habrían recibido una notificación sobre el fin del servicio."
   },
   {
-   "t": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP | El Colombiano",
-   "u": "https://www.elcolombiano.com/colombia/asaltaron-al-alcalde-de-sucre-cauca-desarmaron-a-sus-escoltas-y-se-llevaron-camioneta-de-la-unp-DC44464474",
-   "f": "El Colombiano",
-   "d": "2026-12-04T20:46:38.000Z",
-   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/RSDD/alcalde-suarez-cauca_52303081_20261204074140.jpg",
-   "r": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP | El Colombiano &nbsp;&nbsp; El Colombiano"
-  },
-  {
    "t": "Hombres armados asaltaron al alcalde de Sucre, Cauca, y robaron vehículo asignado por la UNP",
    "u": "https://www.agenciapi.co/noticia/politica/hombres-armados-asaltaron-al-alcalde-de-sucre-cauca-y-robaron-vehiculo-asignado-por-la-unp",
    "f": "Agencia de Periodismo Investigativo",
@@ -81,6 +73,14 @@
    "d": "2026-12-04T18:15:45.000Z",
    "img": "http://www.bing.com/th?id=ONUT.3L1GPZsgppA9eAdHKn9B5A&pid=News",
    "r": "Ni la camioneta de la UNP se salvó: asaltaron al alcalde de Sucre y desarmaron a sus escoltas &nbsp;&nbsp; Revista Semana"
+  },
+  {
+   "t": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP | El Colombiano",
+   "u": "https://www.elcolombiano.com/colombia/asaltaron-al-alcalde-de-sucre-cauca-desarmaron-a-sus-escoltas-y-se-llevaron-camioneta-de-la-unp-DC44464474",
+   "f": "El Colombiano",
+   "d": "2026-12-04T14:38:47.000Z",
+   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/RSDD/alcalde-suarez-cauca_52303081_20261204074140.jpg",
+   "r": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP | El Colombiano &nbsp;&nbsp; El Colombiano"
   },
   {
    "t": "Preocupación en el Cauca por nuevos ataques contra esquemas de seguridad de la UNP: asaltan al esquema del alcalde de Sucre",
@@ -179,6 +179,14 @@
    "r": "Daniel Briceño propone recorte progresivo a UNP y entes de control &nbsp;&nbsp; El Nuevo Siglo"
   },
   {
+   "t": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia”",
+   "u": "https://colombia.as.com/actualidad/de-la-espriella-anuncia-un-cambio-radical-en-los-escoltas-de-colombia-se-acabo-la-mafia-f202612-n/",
+   "f": "AS Colombia",
+   "d": "2026-12-03T03:36:51.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.GY2UwPQOB7oU1Qo8SYyw9A&pid=News",
+   "r": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia” &nbsp;&nbsp; AS Colombia"
+  },
+  {
    "t": "¿Se enredó la llegada de Didier Blanco a la UNP? Leandro Vera aclara el panorama político y técnico",
    "u": "https://enfoqueteve.com/se-enredo-la-llegada-de-didier-blanco-a-la-unp-leandro-vera-aclara-el-panorama-politico-y-tecnico/",
    "f": "Enfoque TeVe",
@@ -225,14 +233,6 @@
    "d": "2026-12-02T20:48:00.000Z",
    "img": "https://www.infobae.com/resizer/v2/PDC6FGOUQBHAJJ6FMB5YLFEORY.jpg?auth=935f8a4d3d348cf265ca5d4c08300ab50c9fcf859b10687e7a247bf6eecec9ed&smart=true&width=1024&height=512&quality=85",
    "r": "Abelardo de la Espriella afirmó que reasignará esquemas de la UNP a personas amenazadas: “Se los vamos a dar a quienes los necesitan” &nbsp;&nbsp; Infobae"
-  },
-  {
-   "t": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia”",
-   "u": "https://colombia.as.com/actualidad/de-la-espriella-anuncia-un-cambio-radical-en-los-escoltas-de-colombia-se-acabo-la-mafia-f202612-n/",
-   "f": "",
-   "d": "2026-12-02T19:37:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.GY2UwPQOB7oU1Qo8SYyw9A&pid=News",
-   "r": "La Unidad Nacional de Protección (UNP) se prepara para una transformación en la composición de sus equipos de seguridad."
   },
   {
    "t": "Depuración en la UNP por orden de Abelardo De La Espriella: “Hemos quitado esquemas a peludos que no lo necesitaban”",
@@ -291,6 +291,14 @@
    "r": "La SIP, la FLIP, el CPJ, RSF y El Veinte reclaman a la Unidad Nacional de Protección de Colombia que explique sus criterios y revoque la decisión sobre el periodista."
   },
   {
+   "t": "La UNP entregó detalles del intento de robo a esquema de protección de una lideresa en Barrancabermeja",
+   "u": "https://www.lafm.com.co/actualidad/barrancabermeja-unp-unidad-nacional-de-proteccion-intento-robo-418911",
+   "f": "La FM",
+   "d": "2026-12-02T00:51:17.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.qlbfmDBfKrUQc6NnlmAmmA&pid=News",
+   "r": "La UNP entregó detalles del intento de robo a esquema de protección de una lideresa en Barrancabermeja &nbsp;&nbsp; La FM"
+  },
+  {
    "t": "La UNP ordenó desmontar esquema de seguridad del exsenador José Vicente Carreño",
    "u": "https://caracol.com.co/2026/12/02/la-unp-ordeno-desmontar-esquema-de-seguridad-del-exsenador-jose-vicente-carreno/?outputType=amp",
    "f": "Caracol Radio",
@@ -313,14 +321,6 @@
    "d": "2026-12-01T14:35:00.000Z",
    "img": "http://www.bing.com/th?id=ONUT.Yk9FIWGIm8zfYy8ryh59tA&pid=News",
    "r": "Gilberto Toro señaló que algunos mandatarios locales no cuentan con el apoyo de la Unidad Nacional de Protección (UNP), aun cuando sus vidas corren peligro por las amenazas que reciben o por residir e ..."
-  },
-  {
-   "t": "La UNP entregó detalles del intento de robo a esquema de protección de una lideresa en Barrancabermeja",
-   "u": "https://www.lafm.com.co/actualidad/barrancabermeja-unp-unidad-nacional-de-proteccion-intento-robo-418911",
-   "f": "",
-   "d": "2026-12-01T13:19:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.qlbfmDBfKrUQc6NnlmAmmA&pid=News",
-   "r": "La entidad explicó cómo ocurrió el intento de hurto contra uno de los integrantes del esquema de protección y reportó que el hecho terminó en un ..."
   },
   {
    "t": "Balacera frente a la UNP en Barrancabermeja: un presunto ladrón murió y otro fue capturado",
@@ -483,14 +483,6 @@
    "r": "UNP revela detalles del intento de robo de camioneta en Suba &nbsp;&nbsp; City Tv"
   },
   {
-   "t": "UNP dio detalles del frustrado robo de camioneta en Bogotá y que dejó dos personas muertas: “Acción heroica”",
-   "u": "https://www.infobae.com/colombia/2026/11/29/unp-dio-detalles-del-frustrado-robo-de-camioneta-en-bogota-y-que-dejo-dos-personas-muertas-accion-heroica/",
-   "f": "Infobae",
-   "d": "2026-11-29T18:21:00.000Z",
-   "img": "https://www.infobae.com/resizer/v2/FGHZJJ5265GSRDZCGGC472MLMU.jpg?auth=8fa46c6bdfa3fd58c4b6898103395a128587dcabfa165c8e4bc7263b754b752c&smart=true&width=1920&height=1080",
-   "r": "UNP dio detalles del frustrado robo de camioneta en Bogotá y que dejó dos personas muertas: “Acción heroica” &nbsp;&nbsp; Infobae"
-  },
-  {
    "t": "Una vagabundería: De La Espriella desmonta escoltas innecesarios",
    "u": "https://noscogiolanoche.com/una-vagabunderia-de-la-espriella-desmonta-escoltas-innecesarios/",
    "f": "Nos Cogió la Noche",
@@ -561,6 +553,14 @@
    "d": "2026-11-29T14:53:05.000Z",
    "img": "https://larazon.co/wp-content/uploads/2026/11/933423955_122331700796206391_348851574110053200_n.jpg",
    "r": "La Policía descarta un atentado en la balacera contra un esquema de la UNP en Suba: dos asaltantes muertos y uno capturado &nbsp;&nbsp; LA RAZÓN.CO"
+  },
+  {
+   "t": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección”",
+   "u": "https://www.elpais.com.co/colombia/de-la-espriella-anuncio-mas-retiros-de-servicios-de-la-unp-se-acabo-la-mafia-de-los-esquemas-de-proteccion-2951.html",
+   "f": "El País",
+   "d": "2026-11-29T13:51:51.000Z",
+   "img": "https://www.elpais.com.co/resizer/v2/RGKDUYO4QNHN7GS5H7KJ44DGLQ.jpg?auth=0b615a9a24a9e59705fa406f10873771b31c221e1929a84b7c00177dfc9c9dd9&smart=true&quality=75&width=1280&height=720",
+   "r": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección” &nbsp;&nbsp; El País"
   }
  ],
  "videos": [
@@ -568,7 +568,7 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-01T04:00:21.844Z"
+   "d": "2026-12-01T15:58:00.990Z"
   },
   {
    "id": "CxsUHUbNWcI",
@@ -581,7 +581,7 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-11-29T04:00:21.844Z"
+   "d": "2026-11-29T15:58:00.990Z"
   },
   {
    "id": "xGlEfsdHbPs",
@@ -645,32 +645,32 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 12",
-  "✓ Bing Noticias: UNP escoltas viáticos — 10",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 0",
   "✓ RSS Infobae — 0",
+  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
+  "✓ Bing Noticias: UNP escoltas viáticos — 9",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
   "✓ Google Noticias: UNP viáticos — 2",
   "✓ RSS Semana — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
   "✓ RSS El Espectador — 0",
-  "✓ Google Noticias: UNP escoltas — 78",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: UNP presupuesto — 14",
+  "✓ Google Noticias: UNP escoltas — 76",
+  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
   "✗ RSS El Colombiano — HTTP 404",
+  "✓ Google Noticias: UNP presupuesto — 15",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 61",
+  "✓ YouTube @NoticiasRCN — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 62",
+  "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
+  "✓ YouTube @ElEspectador — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✓ YouTube @eltiempo — 0",
-  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
