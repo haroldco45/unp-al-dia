@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-07T15:58:05.193Z",
+ "actualizado": "2026-12-08T04:54:30.402Z",
  "total": 70,
  "items": [
+  {
+   "t": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas",
+   "u": "https://www.eltiempo.com/justicia/delitos/fiscalia-le-pidio-a-la-unp-un-esquema-de-proteccion-para-catalina-toro-decana-de-la-nacional-que-denuncia-amenazas-3607746",
+   "f": "El Tiempo",
+   "d": "2026-12-08T02:01:00.000Z",
+   "img": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/19/6aff76a8ac699.png",
+   "r": "El Grupo de Amenazas del ente acusador ya escuchó a la profesora para sumar su versión en la investigación que se abrió."
+  },
   {
    "t": "El revolcón democrático en la UNP",
    "u": "https://www.eltiempo.com/opinion/columnistas/el-revolcon-democratico-en-la-unp-3607350",
@@ -179,14 +187,6 @@
    "r": "Daniel Briceño propone recorte progresivo a UNP y entes de control &nbsp;&nbsp; El Nuevo Siglo"
   },
   {
-   "t": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia”",
-   "u": "https://colombia.as.com/actualidad/de-la-espriella-anuncia-un-cambio-radical-en-los-escoltas-de-colombia-se-acabo-la-mafia-f202612-n/",
-   "f": "AS Colombia",
-   "d": "2026-12-03T03:36:51.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.GY2UwPQOB7oU1Qo8SYyw9A&pid=News",
-   "r": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia” &nbsp;&nbsp; AS Colombia"
-  },
-  {
    "t": "¿Se enredó la llegada de Didier Blanco a la UNP? Leandro Vera aclara el panorama político y técnico",
    "u": "https://enfoqueteve.com/se-enredo-la-llegada-de-didier-blanco-a-la-unp-leandro-vera-aclara-el-panorama-politico-y-tecnico/",
    "f": "Enfoque TeVe",
@@ -233,6 +233,14 @@
    "d": "2026-12-02T20:48:00.000Z",
    "img": "https://www.infobae.com/resizer/v2/PDC6FGOUQBHAJJ6FMB5YLFEORY.jpg?auth=935f8a4d3d348cf265ca5d4c08300ab50c9fcf859b10687e7a247bf6eecec9ed&smart=true&width=1024&height=512&quality=85",
    "r": "Abelardo de la Espriella afirmó que reasignará esquemas de la UNP a personas amenazadas: “Se los vamos a dar a quienes los necesitan” &nbsp;&nbsp; Infobae"
+  },
+  {
+   "t": "De la Espriella anuncia un cambio radical en los escoltas de Colombia: “Se acabó la mafia”",
+   "u": "https://colombia.as.com/actualidad/de-la-espriella-anuncia-un-cambio-radical-en-los-escoltas-de-colombia-se-acabo-la-mafia-f202612-n/",
+   "f": "",
+   "d": "2026-12-02T19:37:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.GY2UwPQOB7oU1Qo8SYyw9A&pid=News",
+   "r": "La Unidad Nacional de Protección (UNP) se prepara para una transformación en la composición de sus equipos de seguridad."
   },
   {
    "t": "Depuración en la UNP por orden de Abelardo De La Espriella: “Hemos quitado esquemas a peludos que no lo necesitaban”",
@@ -331,14 +339,6 @@
    "r": "Balacera frente a la UNP en Barrancabermeja: un presunto ladrón murió y otro fue capturado &nbsp;&nbsp; Blu Radio"
   },
   {
-   "t": "Ataque contra esquema de protección de la UNP dejó un hombre muerto en Barrancabermeja",
-   "u": "https://caracol.com.co/2026/12/01/ataque-contra-esquema-de-proteccion-de-la-unp-dejo-un-hombre-muerto-en-barrancabermeja/",
-   "f": "Caracol Radio",
-   "d": "2026-12-01T10:21:25.000Z",
-   "img": "https://caracol.com.co/resizer/v2/UCM44PWN6RHM5DV4R7ZTTJ5PIY.jpg?auth=53af20dd61fcc5bd1981eb9fbeff7feefec0697fb8555bf7232ce762cd90b3c8&quality=70&width=1200&height=675&smart=true",
-   "r": "Ataque contra esquema de protección de la UNP dejó un hombre muerto en Barrancabermeja &nbsp;&nbsp; Caracol Radio"
-  },
-  {
    "t": "Dictan nueve meses de prisión preventiva a dos investigados por muerte de trabajador de la UNP",
    "u": "https://elregionalpiura.com.pe/index.php/region-piura/150-piura/74897-dictan-nueve-meses-de-prision-preventiva-a-dos-investigados-por-muerte-de-trabajador-de-la-unp",
    "f": "Diario El Regional de Piura",
@@ -393,6 +393,14 @@
    "d": "2026-11-30T23:52:45.000Z",
    "img": "http://www.bing.com/th?id=ONUT.4BbHMfhJD-eMu4AHUbOqPw&pid=News",
    "r": "Un muerto y un capturado dejó enfrentamiento entre escoltas y presuntos ladrones en Barrancabermeja &nbsp;&nbsp; Blu Radio"
+  },
+  {
+   "t": "Ataque contra esquema de protección de la UNP dejó un hombre muerto en Barrancabermeja",
+   "u": "https://caracol.com.co/2026/12/01/ataque-contra-esquema-de-proteccion-de-la-unp-dejo-un-hombre-muerto-en-barrancabermeja/",
+   "f": "",
+   "d": "2026-11-30T21:21:00.000Z",
+   "img": "https://caracol.com.co/resizer/v2/UCM44PWN6RHM5DV4R7ZTTJ5PIY.jpg?auth=53af20dd61fcc5bd1981eb9fbeff7feefec0697fb8555bf7232ce762cd90b3c8&quality=70&width=1200&height=675&smart=true",
+   "r": "Dos hombres armados habrían intentado robar a una lideresa social que se movilizaba con su esquema de protección de la Unidad de Protección Nacional. Uno de los señalados falleció en el lugar y el otr ..."
   },
   {
    "t": "Gobierno seguirá desmontando esquemas de la UNP y ordenó que el 45% de los escoltas sean veteranos de la Fuerza Pública",
@@ -553,14 +561,6 @@
    "d": "2026-11-29T14:53:05.000Z",
    "img": "https://larazon.co/wp-content/uploads/2026/11/933423955_122331700796206391_348851574110053200_n.jpg",
    "r": "La Policía descarta un atentado en la balacera contra un esquema de la UNP en Suba: dos asaltantes muertos y uno capturado &nbsp;&nbsp; LA RAZÓN.CO"
-  },
-  {
-   "t": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección”",
-   "u": "https://www.elpais.com.co/colombia/de-la-espriella-anuncio-mas-retiros-de-servicios-de-la-unp-se-acabo-la-mafia-de-los-esquemas-de-proteccion-2951.html",
-   "f": "El País",
-   "d": "2026-11-29T13:51:51.000Z",
-   "img": "https://www.elpais.com.co/resizer/v2/RGKDUYO4QNHN7GS5H7KJ44DGLQ.jpg?auth=0b615a9a24a9e59705fa406f10873771b31c221e1929a84b7c00177dfc9c9dd9&smart=true&quality=75&width=1280&height=720",
-   "r": "De la Espriella anunció más retiros de servicios de la UNP: “Se acabó la mafia de los esquemas de protección” &nbsp;&nbsp; El País"
   }
  ],
  "videos": [
@@ -581,7 +581,7 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-11-29T15:58:00.990Z"
+   "d": "2026-11-29T04:54:27.002Z"
   },
   {
    "id": "xGlEfsdHbPs",
@@ -645,36 +645,36 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 11",
   "✓ RSS Infobae — 0",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
   "✓ Bing Noticias: UNP escoltas viáticos — 9",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ Google Noticias: UNP viáticos — 2",
-  "✓ RSS Semana — 0",
-  "✓ RSS El Espectador — 0",
-  "✓ Google Noticias: UNP escoltas — 76",
+  "✓ Google Noticias: UNP viáticos — 1",
   "✓ YouTube @NoticiasCaracol — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✗ RSS El Colombiano — HTTP 404",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ RSS Semana — 0",
+  "✓ Google Noticias: UNP escoltas — 76",
+  "✓ RSS El Espectador — 0",
   "✓ Google Noticias: UNP presupuesto — 15",
+  "✗ RSS El Colombiano — HTTP 404",
+  "✓ YouTube búsqueda: UNP escoltas — 1 de 20",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 61",
   "✓ YouTube @NoticiasRCN — 0",
-  "✗ RSS Noticias Caracol — HTTP 404",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
   "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 59",
+  "✗ RSS Noticias Caracol — HTTP 404",
   "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ RSS Pulzo — 0",
-  "✓ RSS El Tiempo — 0",
   "✓ YouTube @ElEspectador — 0",
+  "✓ RSS Pulzo — 0",
+  "✓ RSS El Tiempo — 1",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 1 de 1",
+  "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 69 de 70"
  ]
 }
