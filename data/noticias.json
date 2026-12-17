@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:20:22.026Z",
+ "actualizado": "2026-12-17T03:25:28.775Z",
  "total": 70,
  "items": [
   {
@@ -547,34 +547,34 @@
    "r": "Ni la camioneta de la UNP se salvó: asaltaron al alcalde de Sucre y desarmaron a sus escoltas &nbsp;&nbsp; Revista Semana"
   },
   {
-   "t": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP",
-   "u": "https://www.elcolombiano.com/colombia/asaltaron-al-alcalde-de-sucre-cauca-desarmaron-a-sus-escoltas-y-se-llevaron-camioneta-de-la-unp-DC44464474",
-   "f": "El Colombiano",
-   "d": "2026-12-04T08:00:00.000Z",
-   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/RSDD/alcalde-suarez-cauca_52303081_20261204074140.jpg",
-   "r": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP &nbsp;&nbsp; El Colombiano"
-  },
-  {
    "t": "Robaron camioneta oficial y armas de dotación del esquema de seguridad del alcalde de Sucre, Cauca",
    "u": "https://www.elpais.com.co/judicial/robaron-camioneta-oficial-y-armas-de-dotacion-del-esquema-de-seguridad-del-alcalde-de-sucre-cauca-0421.html",
    "f": "El País",
    "d": "2026-12-04T08:00:00.000Z",
    "img": "https://www.elpais.com.co/resizer/v2/ZXAS2H2WL5GAFK3YAY66M2AGDE.jpg?auth=da5738b286dd1eb43d7947de17591801603141278c6e050feff92bac054bc100&smart=true&quality=75&width=1280&height=720",
    "r": "Robaron camioneta oficial y armas de dotación del esquema de seguridad del alcalde de Sucre, Cauca &nbsp;&nbsp; El País"
+  },
+  {
+   "t": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP",
+   "u": "https://www.elcolombiano.com/colombia/asaltaron-al-alcalde-de-sucre-cauca-desarmaron-a-sus-escoltas-y-se-llevaron-camioneta-de-la-unp-DC44464474",
+   "f": "El Colombiano",
+   "d": "2026-12-04T08:00:00.000Z",
+   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/RSDD/alcalde-suarez-cauca_52303081_20261204074140.jpg",
+   "r": "Asaltaron al alcalde de Sucre, Cauca: desarmaron a sus escoltas y se llevaron camioneta de la UNP &nbsp;&nbsp; El Colombiano"
   }
  ],
  "videos": [
   {
-   "id": "-Lk1fbFz0dA",
-   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
-   "canal": "Noticias Caracol",
-   "d": "2026-12-14T23:20:17.350Z"
-  },
-  {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-14T23:20:17.350Z"
+   "d": "2026-12-15T03:25:25.516Z"
+  },
+  {
+   "id": "-Lk1fbFz0dA",
+   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
+   "canal": "Noticias Caracol",
+   "d": "2026-12-15T03:25:25.515Z"
   },
   {
    "id": "2pHT2zDS5QY",
@@ -648,32 +648,32 @@
   "✓ RSS Infobae — 1",
   "✓ Bing Noticias: UNP escoltas viáticos — 11",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ YouTube @NoticiasCaracol — 0",
   "✓ RSS Semana — 0",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
   "✓ Google Noticias: UNP viáticos — 1",
   "✓ RSS El Espectador — 0",
+  "✓ YouTube @NoticiasCaracol — 0",
+  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: UNP escoltas — 100",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: UNP presupuesto — 18",
   "✓ YouTube @NoticiasRCN — 0",
+  "✓ Google Noticias: UNP presupuesto — 18",
   "✗ YouTube @RevistaSemana — HTTP 404",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 57",
   "✗ RSS Noticias Caracol — HTTP 404",
+  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
   "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
+  "✓ YouTube @ElEspectador — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 1 de 1",
+  "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
 }
