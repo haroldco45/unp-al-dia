@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:19:36.414Z",
+ "actualizado": "2026-12-17T16:47:56.274Z",
  "total": 70,
  "items": [
   {
@@ -403,20 +403,20 @@
    "r": "Presidente De la Espriella plantea revisar esquemas de seguridad de la UNP: \"Tener escoltas se &nbsp;&nbsp; Emisora Atlántico 1070 AM"
   },
   {
-   "t": "UNP: los esquemas de protección no son a perpetuidad",
-   "u": "https://radioguatapuri.com/noticias/unp-los-esquemas-de-proteccion-no-son-a-perpetuidad",
-   "f": "Radio Guatapurí",
-   "d": "2026-12-09T14:11:23.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.HkIpI2yX-nW2VnUWHzCu7Q&pid=News",
-   "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
-  },
-  {
    "t": "Esquemas de seguridad de la UNP, a revisión por orden presidencial",
    "u": "https://zonacero.com/generales/esquemas-de-seguridad-de-la-unp-revision-por-orden-presidencial",
    "f": "Zona Cero",
    "d": "2026-12-09T13:44:00.000Z",
    "img": "http://zonacero.com/sites/default/files/styles/1280_x_530_noticia_interna/public/2026-12/El%20Presidente%20Abelardo%20De%20La%20Espriella_2.jpg?h=42aaebfe&itok=Ewnqb5pK",
    "r": "Esquemas de seguridad de la UNP, a revisión por orden presidencial &nbsp;&nbsp; Zona Cero"
+  },
+  {
+   "t": "UNP: los esquemas de protección no son a perpetuidad",
+   "u": "https://radioguatapuri.com/noticias/unp-los-esquemas-de-proteccion-no-son-a-perpetuidad",
+   "f": "Radio Guatapurí",
+   "d": "2026-12-09T08:00:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.HkIpI2yX-nW2VnUWHzCu7Q&pid=News",
+   "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
   },
   {
    "t": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas",
@@ -568,13 +568,13 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-15T10:19:32.560Z"
+   "d": "2026-12-15T16:47:52.233Z"
   },
   {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-15T10:19:32.560Z"
+   "d": "2026-12-15T16:47:52.233Z"
   },
   {
    "id": "2pHT2zDS5QY",
@@ -644,35 +644,35 @@
   }
  ],
  "diagnostico": [
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
   "✓ RSS Infobae — 0",
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 11",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ Bing Noticias: UNP escoltas viáticos — 11",
+  "✓ Bing Noticias: UNP escoltas viáticos — 9",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ YouTube @NoticiasCaracol — 0",
   "✓ RSS Semana — 0",
+  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
   "✓ Google Noticias: UNP viáticos — 0",
-  "✓ RSS El Espectador — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: UNP escoltas — 100",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✓ RSS El Espectador — 0",
+  "✓ Google Noticias: UNP presupuesto — 17",
   "✓ YouTube @NoticiasRCN — 0",
-  "✓ Google Noticias: UNP presupuesto — 19",
   "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 55",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 53",
   "✓ YouTube @eltiempo — 0",
-  "✗ RSS Blu Radio — HTTP 404",
-  "✓ RSS Pulzo — 0",
-  "✓ RSS El Tiempo — 0",
+  "✗ RSS Noticias Caracol — HTTP 404",
   "✓ YouTube @ElEspectador — 0",
-  "✗ RSS Noticias RCN — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
+  "✗ RSS Blu Radio — HTTP 404",
   "✓ YouTube @BluRadioCo — 0",
+  "✓ RSS Pulzo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
+  "✓ RSS El Tiempo — 0",
+  "✗ RSS Noticias RCN — HTTP 404",
+  "✗ RSS La FM — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
