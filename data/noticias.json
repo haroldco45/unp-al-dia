@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:01:59.017Z",
+ "actualizado": "2026-12-18T17:48:04.826Z",
  "total": 70,
  "items": [
   {
@@ -187,6 +187,14 @@
    "r": "Atacaron y despojaron a dos escoltas de la personera de Argelia, Cauca: la Defensoría pidió investigar y reforzar su protección &nbsp;&nbsp; Infobae"
   },
   {
+   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
+   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
+   "f": "Pulzo",
+   "d": "2026-12-12T02:36:03.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
+   "r": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto &nbsp;&nbsp; Pulzo"
+  },
+  {
    "t": "Unidad Nacional de Protección: sindicato denuncia crisis",
    "u": "https://occidente.co/colombia/crisis-y-reestructuracion-en-la-unidad-nacional-de-proteccion-2026/",
    "f": "Diario Occidente",
@@ -201,14 +209,6 @@
    "d": "2026-12-11T20:25:31.000Z",
    "img": "https://staticprd.minuto30.com/wp-content/uploads/2026/11/2-homicidios-arma-portada.webp",
    "r": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado &nbsp;&nbsp; Minuto30"
-  },
-  {
-   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
-   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
-   "f": "",
-   "d": "2026-12-11T18:36:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
-   "r": "Ataque armado a escoltas de la UNP en Argelia, Cauca, revela la grave amenaza para defensores de derechos humanos en zonas de conflicto."
   },
   {
    "t": "'La defensa de los derechos humanos no puede ejercerse bajo amenazas': rechazo tras violento ataque al esquema de la personera de Argelia, Cauca",
@@ -395,14 +395,6 @@
    "r": "Blindaje y escoltas de la UNP salvaron al periodista Organis Cuadrado de un atentado a bala en Córdoba &nbsp;&nbsp; IFM Noticias"
   },
   {
-   "t": "Presidente De la Espriella plantea revisar esquemas de seguridad de la UNP: \"Tener escoltas se",
-   "u": "https://emisoraatlantico.com.co/politica/presidente-de-la-espriella-plantea-revisar-esquemas-de-seguridad-de-la-unp-tener-escoltas-se-convirtio-en-una-moda/",
-   "f": "Emisora Atlántico 1070 AM",
-   "d": "2026-12-09T14:40:53.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.0HTw55z1WThlDnKYhPeRvg&pid=News",
-   "r": "Presidente De la Espriella plantea revisar esquemas de seguridad de la UNP: \"Tener escoltas se &nbsp;&nbsp; Emisora Atlántico 1070 AM"
-  },
-  {
    "t": "Esquemas de seguridad de la UNP, a revisión por orden presidencial",
    "u": "https://zonacero.com/generales/esquemas-de-seguridad-de-la-unp-revision-por-orden-presidencial",
    "f": "Zona Cero",
@@ -419,6 +411,22 @@
    "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
   },
   {
+   "t": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano",
+   "u": "https://www.elcolombiano.com/colombia/de-la-espriella-retirar-esquemas-seguridad-caso-leon-valencia-JH44613280",
+   "f": "El Colombiano",
+   "d": "2026-12-09T08:00:00.000Z",
+   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/EAHY/abelardo-unp_52333588_20261209092232.jpg",
+   "r": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano &nbsp;&nbsp; El Colombiano"
+  },
+  {
+   "t": "Presidente De la Espriella plantea revisar esquemas de seguridad de la UNP: \"Tener escoltas se",
+   "u": "https://emisoraatlantico.com.co/politica/presidente-de-la-espriella-plantea-revisar-esquemas-de-seguridad-de-la-unp-tener-escoltas-se-convirtio-en-una-moda/",
+   "f": "Emisora Atlántico 1070 AM",
+   "d": "2026-12-09T08:00:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.0HTw55z1WThlDnKYhPeRvg&pid=News",
+   "r": "Presidente De la Espriella plantea revisar esquemas de seguridad de la UNP: \"Tener escoltas se &nbsp;&nbsp; Emisora Atlántico 1070 AM"
+  },
+  {
    "t": "Defensoría advierte aumento de quejas por retiro de esquemas de protección a líderes y defensores",
    "u": "https://www.bluradio.com/nacion/defensoria-advierte-aumento-de-quejas-por-retiro-de-esquemas-de-proteccion-a-lideres-y-defensores-rg10",
    "f": "Blu Radio",
@@ -433,14 +441,6 @@
    "d": "2026-12-09T08:00:00.000Z",
    "img": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff76a8ac699.r_d.415-311-0.png",
    "r": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas &nbsp;&nbsp; El Tiempo"
-  },
-  {
-   "t": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano",
-   "u": "https://www.elcolombiano.com/colombia/de-la-espriella-retirar-esquemas-seguridad-caso-leon-valencia-JH44613280",
-   "f": "El Colombiano",
-   "d": "2026-12-09T08:00:00.000Z",
-   "img": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/EAHY/abelardo-unp_52333588_20261209092232.jpg",
-   "r": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano &nbsp;&nbsp; El Colombiano"
   },
   {
    "t": "UNP evalúa medidas de protección para la decana de derecho de la UNAL tras amenazas",
@@ -507,20 +507,20 @@
    "r": "‘Matador’ perdería su esquema de seguridad: escoltas habrían sido notificados por la UNP &nbsp;&nbsp; Publimetro Colombia"
   },
   {
-   "t": "¿Por qué 'Matador' se quedaría sin esquema de seguridad? Esto se sabe sobre la decisión",
-   "u": "https://www.minuto60.com/colombia/por-que-matador-perderia-su-esquema-seguridad-esto-se-sabe/20274",
-   "f": "Minuto60",
-   "d": "2026-12-05T08:00:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.CmC3iXkBKBkwRYQNOHLo4Q&pid=News",
-   "r": "¿Por qué 'Matador' se quedaría sin esquema de seguridad? Esto se sabe sobre la decisión &nbsp;&nbsp; Minuto60"
-  },
-  {
    "t": "El revolcón democrático en la UNP",
    "u": "https://www.eltiempo.com/opinion/columnistas/el-revolcon-democratico-en-la-unp-3607350",
    "f": "El Tiempo",
    "d": "2026-12-05T08:00:00.000Z",
    "img": "https://imagenes2.eltiempo.com/files/og_thumbnail//uploads/2026/09/25/6ab6d619296d0.png",
    "r": "El revolcón democrático en la UNP &nbsp;&nbsp; El Tiempo"
+  },
+  {
+   "t": "¿Por qué 'Matador' se quedaría sin esquema de seguridad? Esto se sabe sobre la decisión",
+   "u": "https://www.minuto60.com/colombia/por-que-matador-perderia-su-esquema-seguridad-esto-se-sabe/20274",
+   "f": "Minuto60",
+   "d": "2026-12-05T08:00:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.CmC3iXkBKBkwRYQNOHLo4Q&pid=News",
+   "r": "¿Por qué 'Matador' se quedaría sin esquema de seguridad? Esto se sabe sobre la decisión &nbsp;&nbsp; Minuto60"
   },
   {
    "t": "Los millonarios gastos de la paz total de Petro: vuelos privados, escoltas, honorarios y logística",
@@ -568,13 +568,13 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-16T12:01:55.082Z"
+   "d": "2026-12-16T17:48:01.878Z"
   },
   {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-16T12:01:55.082Z"
+   "d": "2026-12-16T17:48:01.878Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,35 +644,35 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
   "✓ RSS Infobae — 0",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
+  "✓ RSS Semana — 0",
   "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
   "✓ YouTube @NoticiasCaracol — 0",
-  "✗ Google Noticias: UNP viáticos — HTTP 429",
-  "✓ RSS Semana — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ Google Noticias: UNP escoltas — 100",
+  "✓ Google Noticias: UNP viáticos — 0",
   "✓ RSS El Espectador — 0",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: UNP presupuesto — 19",
-  "✓ YouTube @NoticiasRCN — 0",
   "✗ RSS El Colombiano — HTTP 404",
+  "✓ Google Noticias: UNP escoltas — 100",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✓ YouTube @NoticiasRCN — 0",
+  "✓ Google Noticias: UNP presupuesto — 20",
   "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 53",
-  "✓ YouTube @eltiempo — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 52",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
+  "✗ RSS Noticias RCN — HTTP 404",
+  "✗ RSS La FM — HTTP 404",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
-  "✗ RSS Noticias RCN — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
