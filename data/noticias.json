@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:28:27.947Z",
+ "actualizado": "2026-12-19T23:22:10.543Z",
  "total": 70,
  "items": [
   {
@@ -235,6 +235,14 @@
    "r": "Atacaron y despojaron a dos escoltas de la personera de Argelia, Cauca: la Defensoría pidió investigar y reforzar su protección &nbsp;&nbsp; Infobae"
   },
   {
+   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
+   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
+   "f": "Pulzo",
+   "d": "2026-12-12T02:36:03.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
+   "r": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto &nbsp;&nbsp; Pulzo"
+  },
+  {
    "t": "Unidad Nacional de Protección: sindicato denuncia crisis",
    "u": "https://occidente.co/colombia/crisis-y-reestructuracion-en-la-unidad-nacional-de-proteccion-2026/",
    "f": "Diario Occidente",
@@ -251,28 +259,12 @@
    "r": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado &nbsp;&nbsp; Minuto30"
   },
   {
-   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
-   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
-   "f": "",
-   "d": "2026-12-11T18:36:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
-   "r": "Ataque armado a escoltas de la UNP en Argelia, Cauca, revela la grave amenaza para defensores de derechos humanos en zonas de conflicto."
-  },
-  {
    "t": "'La defensa de los derechos humanos no puede ejercerse bajo amenazas': rechazo tras violento ataque al esquema de la personera de Argelia, Cauca",
    "u": "https://www.msn.com/es-co/noticias/otras/la-defensa-de-los-derechos-humanos-no-puede-ejercerse-bajo-amenazas-rechazo-tras-violento-ataque-al-esquema-de-la-personera-de-argelia-cauca/ar-AA2jnKSE",
    "f": "",
    "d": "2026-12-11T18:24:52.000Z",
    "img": "http://www.bing.com/th?id=ORMS.3f4236d76824701c45bfc24d4d4842e1&pid=News",
    "r": "La Defensoría del Pueblo y el personero de Cali exigieron medidas urgentes tras intimidación contra servidores de la UNP."
-  },
-  {
-   "t": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia",
-   "u": "https://www.lapatria.com/sucesos/escolta-de-la-unp-natural-de-manizales-murio-tras-recibir-un-pisoton-durante-una-pelea-en",
-   "f": "La Patria",
-   "d": "2026-12-11T17:01:00.000Z",
-   "img": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/caldense%20muerto%20Chigorodo%20Antioquia%20UNP.jpeg?itok=O8qnyutL",
-   "r": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia &nbsp;&nbsp; La Patria"
   },
   {
    "t": "Alcalde de Pasto lleva tres años esperando un vehículo blindado de la UNP: denunció que debe movilizarse en un carro acondicionado",
@@ -299,12 +291,28 @@
    "r": "Alcalde de Pasto se quejó de que la UNP no le ha adjudicado un vehículo blindado, a pesar de que lleva tres años solicitándolo por amenazas en su contra &nbsp;&nbsp; Infobae"
   },
   {
+   "t": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia",
+   "u": "https://www.lapatria.com/sucesos/escolta-de-la-unp-natural-de-manizales-murio-tras-recibir-un-pisoton-durante-una-pelea-en",
+   "f": "La Patria",
+   "d": "2026-12-11T08:00:00.000Z",
+   "img": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/caldense%20muerto%20Chigorodo%20Antioquia%20UNP.jpeg?itok=O8qnyutL",
+   "r": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia &nbsp;&nbsp; La Patria"
+  },
+  {
    "t": "La UNP y el debate por la reducción de los esquemas de protección: ¿cuándo está justificado?",
    "u": "https://www.eltiempo.com/politica/gobierno/la-unp-y-el-debate-por-la-reduccion-de-los-esquemas-de-proteccion-cuando-esta-justificado-y-cuando-resulta-innecesario-3608841",
    "f": "",
    "d": "2026-12-11T06:17:00.000Z",
    "img": "http://www.bing.com/th?id=ONUT.Z3ctAO45GyA1DVoLNlqHwA&pid=News",
    "r": "Revisión anunciada por De La Espriella pone el foco en cuánto le cuestan estos dispositivos al erario y con qué criterios deben asignarse o retirarse."
+  },
+  {
+   "t": "Escoltas de la UNP estarían borrachos cuando protagonizaron una riña que dejó uno de ellos muerto",
+   "u": "https://www.msn.com/es-co/noticias/otras/escoltas-de-la-unp-estar%C3%ADan-borrachos-cuando-protagonizaron-una-ri%C3%B1a-que-dej%C3%B3-uno-de-ellos-muerto/ar-AA2jjlzY",
+   "f": "Publimetro Colombia",
+   "d": "2026-12-11T02:44:39.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.HxuF-naBIDCxj3HVZaRw_Q&pid=News",
+   "r": "Escoltas de la UNP estarían borrachos cuando protagonizaron una riña que dejó uno de ellos muerto &nbsp;&nbsp; Publimetro Colombia"
   },
   {
    "t": "Riña entre integrantes de un esquema de protección de la UNP dejó un muerto en Chigorodó",
@@ -345,14 +353,6 @@
    "d": "2026-12-10T19:04:48.000Z",
    "img": "https://caracoltv.brightspotcdn.com/dims4/default/5cfc86f/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F6e%2Fba%2F4c1345e84f3488dc9a3a637993f9%2Funp.jpg",
    "r": "Asesinan a escolta de la UNP en medio de riña en un billar de Chigorodó, Antioquia &nbsp;&nbsp; Blu Radio"
-  },
-  {
-   "t": "Escoltas de la UNP estarían borrachos cuando protagonizaron una riña que dejó uno de ellos muerto",
-   "u": "https://www.msn.com/es-co/noticias/otras/escoltas-de-la-unp-estar%C3%ADan-borrachos-cuando-protagonizaron-una-ri%C3%B1a-que-dej%C3%B3-uno-de-ellos-muerto/ar-AA2jjlzY",
-   "f": "",
-   "d": "2026-12-10T18:44:39.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.HxuF-naBIDCxj3HVZaRw_Q&pid=News",
-   "r": "Los hombres se encontraban departiendo en un billar de Chigorodó, Antioquia, cuando se desató un enfrentamiento que terminó en tragedia."
   },
   {
    "t": "Riña entre integrantes de un esquema de seguridad de la UNP del Chocó terminó con un escolta muerto",
@@ -467,20 +467,20 @@
    "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
   },
   {
-   "t": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas",
-   "u": "https://www.eltiempo.com/justicia/delitos/fiscalia-le-pidio-a-la-unp-un-esquema-de-proteccion-para-catalina-toro-decana-de-la-nacional-que-denuncia-amenazas-3607746",
-   "f": "El Tiempo",
-   "d": "2026-12-09T08:00:00.000Z",
-   "img": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff76a8ac699.r_d.415-311-0.png",
-   "r": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas &nbsp;&nbsp; El Tiempo"
-  },
-  {
    "t": "Defensoría advierte aumento de quejas por retiro de esquemas de protección a líderes y defensores",
    "u": "https://www.bluradio.com/nacion/defensoria-advierte-aumento-de-quejas-por-retiro-de-esquemas-de-proteccion-a-lideres-y-defensores-rg10",
    "f": "Blu Radio",
    "d": "2026-12-09T08:00:00.000Z",
    "img": "https://caracoltv.brightspotcdn.com/dims4/default/95996f2/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fc0%2F12%2Fd125d2494055abc78e6b40da7cf8%2Fcamionetas-de-unp.jpg",
    "r": "Defensoría advierte aumento de quejas por retiro de esquemas de protección a líderes y defensores &nbsp;&nbsp; Blu Radio"
+  },
+  {
+   "t": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas",
+   "u": "https://www.eltiempo.com/justicia/delitos/fiscalia-le-pidio-a-la-unp-un-esquema-de-proteccion-para-catalina-toro-decana-de-la-nacional-que-denuncia-amenazas-3607746",
+   "f": "El Tiempo",
+   "d": "2026-12-09T08:00:00.000Z",
+   "img": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6aff76a8ac699.r_d.415-311-0.png",
+   "r": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas &nbsp;&nbsp; El Tiempo"
   },
   {
    "t": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano",
@@ -568,7 +568,7 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-17T20:28:24.409Z"
+   "d": "2026-12-17T23:22:07.293Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -580,7 +580,7 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-16T20:28:24.409Z"
+   "d": "2026-12-16T23:22:07.293Z"
   },
   {
    "id": "2pHT2zDS5QY",
@@ -644,33 +644,33 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 8",
-  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 11",
-  "✓ Google Noticias: UNP viáticos — 0",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
   "✓ RSS Infobae — 0",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
+  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
   "✓ RSS Semana — 0",
+  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ Google Noticias: UNP viáticos — 0",
+  "✓ RSS El Espectador — 0",
+  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: UNP escoltas — 100",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ Google Noticias: UNP presupuesto — 17",
   "✓ YouTube @NoticiasRCN — 0",
+  "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ Google Noticias: UNP presupuesto — 17",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ RSS El Espectador — 0",
-  "✗ YouTube @RevistaSemana — HTTP 404",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 57",
-  "✓ YouTube @eltiempo — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
-  "✓ YouTube @BluRadioCo — 0",
   "✗ RSS La FM — HTTP 404",
+  "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
