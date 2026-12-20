@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T23:22:10.543Z",
+ "actualizado": "2026-12-20T02:08:52.871Z",
  "total": 70,
  "items": [
   {
@@ -568,19 +568,19 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-17T23:22:07.293Z"
+   "d": "2026-12-18T02:08:47.146Z"
+  },
+  {
+   "id": "-Lk1fbFz0dA",
+   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
+   "canal": "Noticias Caracol",
+   "d": "2026-12-17T02:08:47.146Z"
   },
   {
    "id": "TMh7mnhqKXM",
    "t": "¿Reforma a UNP? Becerra y Uscátegui debaten sobre inclusión de veteranos de la fuerza pública | 6AMW",
    "canal": "Caracol Radio",
    "d": "2026-12-17T01:01:46.792Z"
-  },
-  {
-   "id": "-Lk1fbFz0dA",
-   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
-   "canal": "Noticias Caracol",
-   "d": "2026-12-16T23:22:07.293Z"
   },
   {
    "id": "2pHT2zDS5QY",
@@ -645,31 +645,31 @@
  ],
  "diagnostico": [
   "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
-  "✓ RSS Infobae — 0",
-  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ RSS Semana — 0",
-  "✓ YouTube @NoticiasCaracol — 0",
   "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: UNP viáticos — 0",
-  "✓ RSS El Espectador — 0",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: UNP escoltas — 100",
+  "✓ RSS Infobae — 0",
+  "✓ RSS Semana — 0",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✓ RSS El Espectador — 0",
+  "✓ Google Noticias: UNP escoltas — 100",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ Google Noticias: UNP presupuesto — 17",
+  "✗ RSS El Colombiano — HTTP 404",
+  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
+  "✗ RSS Noticias Caracol — HTTP 404",
   "✓ YouTube @NoticiasRCN — 0",
   "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ Google Noticias: UNP presupuesto — 17",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
-  "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS La FM — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
