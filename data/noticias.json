@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-20T22:41:57.982Z",
+ "actualizado": "2026-12-21T01:51:13.505Z",
  "total": 70,
  "items": [
+  {
+   "t": "¿Por qué la UNP no ha reforzado el esquema de seguridad del alcalde de Pasto a pesar del riesgo extraordinario?",
+   "u": "https://www.noticiasrcn.com/colombia/por-que-la-unp-no-ha-reforzado-el-esquema-de-seguridad-del-alcalde-de-pasto-a-pesar-del-riesgo-extraordinario-1093705",
+   "f": "Noticias RCN",
+   "d": "2026-12-20T22:36:13.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.AHF8ELA5UgSsGQGExwhNJA&pid=News",
+   "r": "¿Por qué la UNP no ha reforzado el esquema de seguridad del alcalde de Pasto a pesar del riesgo extraordinario? &nbsp;&nbsp; Noticias RCN"
+  },
   {
    "t": "Es urgente reforzar la protección de la personera de Argelia (Cauca) y de su equipo de trabajo tras el ataque contra su esquema de seguridad",
    "u": "https://www.defensoria.gov.co/web/guest/w/es-urgente-reforzar-la-proteccion-de-la-personera-de-argelia-cauca-y-de-su-equipo-de-trabajo-tras-el-ataque-contra-su-esquema-de-seguridad?redirect=%2F",
@@ -9,14 +17,6 @@
    "d": "2026-12-20T18:03:35.000Z",
    "img": "",
    "r": "Es urgente reforzar la protección de la personera de Argelia (Cauca) y de su equipo de trabajo tras el ataque contra su esquema de seguridad &nbsp;&nbsp; Defensoría del Pueblo de Colombia"
-  },
-  {
-   "t": "¿Por qué la UNP no ha reforzado el esquema de seguridad del alcalde de Pasto a pesar del riesgo extraordinario?",
-   "u": "https://www.noticiasrcn.com/colombia/por-que-la-unp-no-ha-reforzado-el-esquema-de-seguridad-del-alcalde-de-pasto-a-pesar-del-riesgo-extraordinario-1093705",
-   "f": "",
-   "d": "2026-12-19T21:36:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.AHF8ELA5UgSsGQGExwhNJA&pid=News",
-   "r": "Aunque la UNP declaró insuficiente el esquema asignado al alcalde de Pasto, la misma entidad se ha negado a entregarle un vehículo blindado."
   },
   {
    "t": "Exdirector de UNP en la mira de la Fiscalía",
@@ -565,6 +565,13 @@
  ],
  "videos": [
   {
+   "id": "PAXgkIVY-y0",
+   "t": "¿Por qué la UNP no ha reforzado el esquema del alcalde de Pasto a pesar del riesgo extraordinario?",
+   "canal": "Noticias RCN",
+   "d": "2026-12-20T22:34:46+00:00",
+   "r": "#NoticiasRCN | Riesgo extraordinario y un esquema de protección que, según documentos oficiales, nunca estuvo a la altura de la amenaza, es la situación que enfrenta el alcalde de Pasto, Martín Toro M"
+  },
+  {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
@@ -580,7 +587,7 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-17T22:41:53.965Z"
+   "d": "2026-12-18T01:51:08.302Z"
   },
   {
    "id": "2pHT2zDS5QY",
@@ -635,44 +642,38 @@
    "t": "Se tenía que decir: ¿Deicy Jiménez tenía esquema de la UNP cuando trabajaba en Mininterior?",
    "canal": "Noticias RCN",
    "d": "2026-11-27T20:27:35.886Z"
-  },
-  {
-   "id": "IMORts2u8Hk",
-   "t": "¿Cuánto costó la implementación de la paz total? UNP revela alarmantes datos",
-   "canal": "Noticias RCN",
-   "d": "2026-11-27T10:16:29.357Z"
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 6",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
-  "✓ RSS Infobae — 0",
   "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
+  "✓ RSS Infobae — 0",
   "✓ Google Noticias: UNP viáticos — 0",
-  "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP escoltas — 100",
-  "✓ YouTube búsqueda: UNP escoltas — 3 de 20",
   "✓ RSS Semana — 0",
-  "✓ Google Noticias: UNP presupuesto — 17",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ YouTube búsqueda: UNP escoltas — 1 de 20",
+  "✓ Google Noticias: UNP escoltas — 100",
   "✓ RSS El Espectador — 0",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 57",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ Google Noticias: UNP presupuesto — 17",
+  "✓ YouTube @NoticiasCaracol — 0",
   "✗ RSS El Colombiano — HTTP 404",
-  "✓ YouTube @eltiempo — 0",
+  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 57",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
+  "✓ YouTube @NoticiasRCN — 1",
+  "✗ YouTube @RevistaSemana — HTTP 404",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
+  "✓ RSS El Tiempo — 0",
+  "✗ RSS Noticias RCN — HTTP 404",
+  "✓ YouTube @eltiempo — 0",
+  "✗ RSS La FM — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
-  "✓ RSS El Tiempo — 0",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✗ RSS Noticias RCN — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
