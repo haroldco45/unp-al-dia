@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T00:56:48.087Z",
+ "actualizado": "2026-12-22T07:23:12.096Z",
  "total": 70,
  "items": [
   {
@@ -243,6 +243,14 @@
    "r": "Debate sobre la reducción de esquemas de protección en la UNP &nbsp;&nbsp; Estrella Digital Colombia"
   },
   {
+   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
+   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
+   "f": "Pulzo",
+   "d": "2026-12-12T02:36:03.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
+   "r": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto &nbsp;&nbsp; Pulzo"
+  },
+  {
    "t": "'La defensa de los derechos humanos no puede ejercerse bajo amenazas': rechazo tras violento ataque al esquema de la personera de Argelia, Cauca",
    "u": "https://www.msn.com/es-co/noticias/otras/la-defensa-de-los-derechos-humanos-no-puede-ejercerse-bajo-amenazas-rechazo-tras-violento-ataque-al-esquema-de-la-personera-de-argelia-cauca/ar-AA2jnKSE",
    "f": "",
@@ -267,14 +275,6 @@
    "r": "Escoltas de la UNP protagonizaron riña en Chigorodó que dejó un muerto y un capturado ¿qué sucedió? &nbsp;&nbsp; Hora 13 Noticias"
   },
   {
-   "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
-   "u": "https://www.pulzo.com/nacion/ataque-a-escoltas-de-la-unp-en-argelia-cauca-alarma-por-riesgo-a-defensores-de-derechos-humanos-PP5378201A",
-   "f": "Pulzo",
-   "d": "2026-12-11T08:00:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.VBU1Hcy-WXRHb1ZeYrnVOg&pid=News",
-   "r": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto &nbsp;&nbsp; Pulzo"
-  },
-  {
    "t": "Alcalde de Pasto se quejó de que la UNP no le ha adjudicado un vehículo blindado, a pesar de que lleva tres años solicitándolo por amenazas en su contra",
    "u": "https://www.infobae.com/colombia/2026/12/11/alcalde-de-pasto-se-quejo-de-que-la-unp-no-le-ha-adjudicado-un-vehiculo-blindado-a-pesar-de-que-lleva-tres-anos-solicitandolo-por-amenazas-en-su-contra/",
    "f": "Infobae",
@@ -283,20 +283,20 @@
    "r": "Alcalde de Pasto se quejó de que la UNP no le ha adjudicado un vehículo blindado, a pesar de que lleva tres años solicitándolo por amenazas en su contra &nbsp;&nbsp; Infobae"
   },
   {
-   "t": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia",
-   "u": "https://www.lapatria.com/sucesos/escolta-de-la-unp-natural-de-manizales-murio-tras-recibir-un-pisoton-durante-una-pelea-en",
-   "f": "La Patria",
-   "d": "2026-12-11T08:00:00.000Z",
-   "img": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/caldense%20muerto%20Chigorodo%20Antioquia%20UNP.jpeg?itok=O8qnyutL",
-   "r": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia &nbsp;&nbsp; La Patria"
-  },
-  {
    "t": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado",
    "u": "https://www.minuto30.com/escolta-de-la-unp-muerto-en-un-billar-de-chigorodo/1740227/",
    "f": "Minuto30",
    "d": "2026-12-11T08:00:00.000Z",
    "img": "https://staticprd.minuto30.com/wp-content/uploads/2026/11/2-homicidios-arma-portada.webp",
    "r": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado &nbsp;&nbsp; Minuto30"
+  },
+  {
+   "t": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia",
+   "u": "https://www.lapatria.com/sucesos/escolta-de-la-unp-natural-de-manizales-murio-tras-recibir-un-pisoton-durante-una-pelea-en",
+   "f": "La Patria",
+   "d": "2026-12-11T08:00:00.000Z",
+   "img": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/caldense%20muerto%20Chigorodo%20Antioquia%20UNP.jpeg?itok=O8qnyutL",
+   "r": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia &nbsp;&nbsp; La Patria"
   },
   {
    "t": "Atacaron y despojaron a dos escoltas de la personera de Argelia, Cauca: la Defensoría pidió investigar y reforzar su protección",
@@ -565,16 +565,16 @@
  ],
  "videos": [
   {
-   "id": "-Lk1fbFz0dA",
-   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
-   "canal": "Noticias Caracol",
-   "d": "2026-12-19T00:56:43.460Z"
-  },
-  {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-19T00:56:43.459Z"
+   "d": "2026-12-19T07:23:08.819Z"
+  },
+  {
+   "id": "-Lk1fbFz0dA",
+   "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
+   "canal": "Noticias Caracol",
+   "d": "2026-12-19T07:23:08.819Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,36 +644,36 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
   "✓ RSS Infobae — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
+  "✓ Bing Noticias: UNP escoltas viáticos — 8",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 10",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP viáticos — 0",
+  "✗ YouTube búsqueda: UNP Unidad Nacional de Protección — sin datos",
   "✓ RSS Semana — 0",
-  "✓ Google Noticias: UNP escoltas — 100",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
   "✓ RSS El Espectador — 0",
+  "✗ YouTube @NoticiasCaracol — HTTP 503",
+  "✓ Google Noticias: UNP viáticos — 0",
+  "✗ RSS El Colombiano — HTTP 404",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✓ Google Noticias: UNP escoltas — 100",
+  "✗ YouTube @NoticiasRCN — HTTP 503",
+  "✗ YouTube @RevistaSemana — HTTP 404",
   "✓ Google Noticias: UNP presupuesto — 14",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 54",
-  "✓ YouTube @eltiempo — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ YouTube @ElEspectador — 0",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 53",
+  "✗ YouTube @eltiempo — HTTP 503",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ YouTube @BluRadioCo — 0",
+  "✗ YouTube @ElEspectador — HTTP 503",
   "✓ RSS Pulzo — 0",
-  "✗ YouTube @NoticiasUno — HTTP 404",
-  "✗ YouTube @CambioColombia — HTTP 404",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 1 de 1",
+  "✗ YouTube @BluRadioCo — HTTP 503",
+  "✗ YouTube @NoticiasUno — HTTP 404",
+  "✗ YouTube @CambioColombia — HTTP 404",
+  "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
 }
