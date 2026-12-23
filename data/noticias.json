@@ -1,7 +1,15 @@
 {
- "actualizado": "2026-12-23T07:39:12.056Z",
+ "actualizado": "2026-12-23T15:32:00.558Z",
  "total": 70,
  "items": [
+  {
+   "t": "Corpades cuestiona a la UNP por desmontar esquema de protección de periodista pese a reconocer riesgo extraordinario del 50,55%",
+   "u": "https://www.infobae.com/colombia/2026/12/23/corpades-cuestiona-a-la-unp-por-desmontar-esquema-de-proteccion-de-periodista-pese-a-reconocer-riesgo-extraordinario-del-5055/",
+   "f": "Infobae",
+   "d": "2026-12-23T08:18:56.000Z",
+   "img": "https://www.infobae.com/resizer/v2/B5GMZ3NFTNCRZG3X2PW34EJAKE.png?auth=d31106f538ac8bda2a4ab7a8a99f3ee93f021c1a2cc83a8fe672f03b10294217&smart=true&width=1920&height=1080",
+   "r": "La organización denunció que no pudo participar en la sesión del Cerrem en la que se evaluó la seguridad del periodista JDME y anunció acciones administrativas y judiciales para exigir garantías de participación y revisar las medidas asignadas"
+  },
   {
    "t": "Denuncian que UNP desmontó esquema de seguridad de periodista pese a reconocer riesgo extraordinario",
    "u": "https://cambiocolombia.com/poder/articulo/2026/12/unp-desmonto-esquema-de-seguridad-de-periodista-y-defensor-de-dd-hh-pese-a-reconocer-riesgo-extraordinario",
@@ -491,6 +499,14 @@
    "r": "\"Tener escoltas se convirtió en una moda\": De La Espriella anunció revisión nombre por nombre de los esquemas de protección pagados por el Estado &nbsp;&nbsp; IFM Noticias"
   },
   {
+   "t": "UNP: los esquemas de protección no son a perpetuidad",
+   "u": "https://radioguatapuri.com/noticias/unp-los-esquemas-de-proteccion-no-son-a-perpetuidad",
+   "f": "Radio Guatapurí",
+   "d": "2026-12-09T08:00:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.HkIpI2yX-nW2VnUWHzCu7Q&pid=News",
+   "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
+  },
+  {
    "t": "De la Espriella habla de retirar más esquemas de seguridad y confirma que le cancelaron el de León Valencia | El Colombiano",
    "u": "https://www.elcolombiano.com/colombia/de-la-espriella-retirar-esquemas-seguridad-caso-leon-valencia-JH44613280",
    "f": "El Colombiano",
@@ -523,14 +539,6 @@
    "r": "Blindaje y escoltas de la UNP salvaron al periodista Organis Cuadrado de un atentado a bala en Córdoba &nbsp;&nbsp; IFM Noticias"
   },
   {
-   "t": "UNP: los esquemas de protección no son a perpetuidad",
-   "u": "https://radioguatapuri.com/noticias/unp-los-esquemas-de-proteccion-no-son-a-perpetuidad",
-   "f": "Radio Guatapurí",
-   "d": "2026-12-09T08:00:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.HkIpI2yX-nW2VnUWHzCu7Q&pid=News",
-   "r": "UNP: los esquemas de protección no son a perpetuidad &nbsp;&nbsp; Radio Guatapurí"
-  },
-  {
    "t": "Fiscalía le pidió a la UNP un esquema de protección para Catalina Toro, decana de la Nacional que denuncia amenazas",
    "u": "https://www.eltiempo.com/justicia/delitos/fiscalia-le-pidio-a-la-unp-un-esquema-de-proteccion-para-catalina-toro-decana-de-la-nacional-que-denuncia-amenazas-3607746",
    "f": "El Tiempo",
@@ -553,28 +561,26 @@
    "d": "2026-12-08T20:07:49.000Z",
    "img": "https://imagenes.noticiasrcn.com/cms/2026/12/08150341/amenazas-universidad-nacional-decana-catalina-toro.webp?w=1280",
    "r": "UNP evalúa medidas de protección para la decana de derecho de la UNAL tras amenazas &nbsp;&nbsp; Noticias RCN"
-  },
-  {
-   "t": "Defensoría le pide a la UNP revisar con urgencia la protección del periodista Organis Cuadrado tras atentado",
-   "u": "https://larazon.co/defensoria-le-pide-a-la-unp-revisar-con-urgencia-la-proteccion-del-periodista-organis-cuadrado-tras-atentado/",
-   "f": "LA RAZÓN.CO",
-   "d": "2026-12-08T20:05:43.000Z",
-   "img": "https://larazon.co/wp-content/uploads/2026/12/organis-cuadrado-1024x683.png",
-   "r": "Defensoría le pide a la UNP revisar con urgencia la protección del periodista Organis Cuadrado tras atentado &nbsp;&nbsp; LA RAZÓN.CO"
   }
  ],
  "videos": [
   {
-   "id": "w8NcewrOhJw",
-   "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
-   "canal": "Kienyke",
-   "d": "2026-12-20T07:39:07.602Z"
+   "id": "KYj8fOmpuH8",
+   "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
+   "canal": "CAMBIO",
+   "d": "2026-12-22T15:31:47.763Z"
   },
   {
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-20T07:39:07.602Z"
+   "d": "2026-12-20T15:31:48.257Z"
+  },
+  {
+   "id": "w8NcewrOhJw",
+   "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
+   "canal": "Kienyke",
+   "d": "2026-12-20T15:31:48.257Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -635,45 +641,39 @@
    "canal": "Blu Radio",
    "d": "2026-11-28T17:28:39+00:00",
    "r": "Dos presuntos delincuentes muertos y dos capturados dejó un intento de hurto a una camioneta de la UNP que terminó en un intercambio de disparos en el norte de Bogotá. El hecho ocurrió hacia la 1:40 d"
-  },
-  {
-   "id": "BtC3UlHkek0",
-   "t": "Se tenía que decir: ¿Deicy Jiménez tenía esquema de la UNP cuando trabajaba en Mininterior?",
-   "canal": "Noticias RCN",
-   "d": "2026-11-27T20:27:35.886Z"
   }
  ],
  "diagnostico": [
+  "✓ RSS Infobae — 1",
   "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 9",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
-  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✗ YouTube @NoticiasCaracol — HTTP 503",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 0 de 20",
-  "✓ RSS Infobae — 0",
-  "✓ Google Noticias: UNP viáticos — 0",
-  "✓ Google Noticias: UNP escoltas — 100",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✗ Google Noticias: \"Unidad Nacional de Protección\" — HTTP 429",
   "✓ RSS Semana — 0",
-  "✗ YouTube @NoticiasRCN — HTTP 503",
-  "✓ Google Noticias: UNP presupuesto — 15",
-  "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
+  "✓ Google Noticias: UNP viáticos — 0",
+  "✓ Bing Noticias: UNP escoltas viáticos — 8",
+  "✓ YouTube @NoticiasCaracol — 0",
   "✓ RSS El Espectador — 0",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
-  "✗ YouTube @eltiempo — HTTP 503",
   "✗ RSS El Colombiano — HTTP 404",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✗ Google Noticias: UNP escoltas — HTTP 429",
+  "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
+  "✓ Google Noticias: UNP presupuesto — 15",
+  "✓ YouTube @NoticiasRCN — 0",
+  "✗ YouTube @RevistaSemana — HTTP 404",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✗ YouTube @ElEspectador — HTTP 503",
+  "✓ Google Noticias: Alejandro Murcia UNP — 2",
+  "✗ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — HTTP 429",
+  "✓ YouTube @eltiempo — 0",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
-  "✗ YouTube @BluRadioCo — HTTP 503",
-  "✗ YouTube @NoticiasUno — HTTP 404",
-  "✗ YouTube @CambioColombia — HTTP 404",
   "✓ RSS El Tiempo — 0",
+  "✓ YouTube @ElEspectador — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 1 de 1",
+  "✓ YouTube @BluRadioCo — 0",
+  "✗ YouTube @NoticiasUno — HTTP 404",
+  "✗ YouTube @CambioColombia — HTTP 404",
+  "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 68 de 70"
  ]
 }
