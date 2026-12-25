@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:15:48.604Z",
+ "actualizado": "2026-12-25T21:26:31.626Z",
  "total": 70,
  "items": [
   {
@@ -9,14 +9,6 @@
    "d": "2026-12-24T15:32:58.000Z",
    "img": "https://www.infobae.com/resizer/v2/73PUOWWLLJHJPBKY34C6HEZLSY.jpeg?auth=a88512b1de4ff6de08acc2acf3320f2d9a22eaec666c3a35ee4e95926d2e82e7&smart=true&width=640&height=360",
    "r": "Las autoridades confirmaron que la presidenta de la SAE no viajaba en el vehículo atacado cerca de las 11:00 a. m. del 22 de diciembre en la avenida Circunvalar y que ninguno de los integrantes de la UNP resultó herido"
-  },
-  {
-   "t": "Retiran esquema de seguridad de la UNP al exsenador Óscar Barreto tras revisión de requisitos en Colombia",
-   "u": "https://www.pulzo.com/nacion/unp-retira-esquema-de-seguridad-a-oscar-barreto-en-tolima-motivos-riesgos-y-procesos-judiciales-PP5387881A",
-   "f": "Pulzo",
-   "d": "2026-12-24T12:51:03.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.rvT364LBSC8-TDYOUyIwbQ&pid=News",
-   "r": "Retiran esquema de seguridad de la UNP al exsenador Óscar Barreto tras revisión de requisitos en Colombia &nbsp;&nbsp; Pulzo"
   },
   {
    "t": "Balacera y huida: revelan detalles de atentado contra presidenta de la SAE en Bogotá",
@@ -49,6 +41,14 @@
    "d": "2026-12-24T08:28:00.000Z",
    "img": "http://www.bing.com/th?id=ONUT.yWNyjqH97PkPwDF2AecLnQ&pid=News",
    "r": "Los problemas judiciales de Petro y Matador tienen consecuencias colaterales. Su abogado denunció que la UNP le retiró el esquema de seguridad."
+  },
+  {
+   "t": "Retiran esquema de seguridad de la UNP al exsenador Óscar Barreto tras revisión de requisitos en Colombia",
+   "u": "https://www.pulzo.com/nacion/unp-retira-esquema-de-seguridad-a-oscar-barreto-en-tolima-motivos-riesgos-y-procesos-judiciales-PP5387881A",
+   "f": "",
+   "d": "2026-12-24T04:51:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.rvT364LBSC8-TDYOUyIwbQ&pid=News",
+   "r": "La UNP retiró el esquema de seguridad a Óscar Barreto tras su salida del Senado y la reevaluación de su nivel de riesgo personal."
   },
   {
    "t": "“Quien se mete con un funcionario de mi Gobierno se mete conmigo”: De la Espriella advierte tras atentado contra esquema de la presidenta de la SAE",
@@ -568,19 +568,19 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-22T16:15:43.940Z"
+   "d": "2026-12-22T21:26:27.463Z"
   },
   {
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-22T16:15:43.940Z"
+   "d": "2026-12-22T21:26:27.463Z"
   },
   {
    "id": "KYj8fOmpuH8",
    "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
    "canal": "CAMBIO",
-   "d": "2026-12-22T16:15:43.461Z"
+   "d": "2026-12-21T21:26:27.053Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,32 +644,32 @@
   }
  ],
  "diagnostico": [
-  "✓ RSS Infobae — 0",
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 12",
-  "✓ RSS Semana — 0",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
+  "✓ Bing Noticias: UNP escoltas viáticos — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
+  "✓ RSS Infobae — 0",
   "✓ Google Noticias: UNP viáticos — 1",
-  "✓ RSS El Espectador — 0",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
   "✓ YouTube @NoticiasCaracol — 0",
+  "✓ RSS Semana — 0",
   "✓ Google Noticias: UNP escoltas — 97",
-  "✗ RSS El Colombiano — HTTP 404",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ Google Noticias: UNP presupuesto — 13",
+  "✓ Google Noticias: UNP presupuesto — 12",
+  "✓ RSS El Espectador — 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 58",
   "✓ YouTube @NoticiasRCN — 0",
-  "✗ RSS Blu Radio — HTTP 404",
   "✗ YouTube @RevistaSemana — HTTP 404",
+  "✗ RSS El Colombiano — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 58",
+  "✗ RSS Noticias Caracol — HTTP 404",
+  "✓ YouTube @eltiempo — 0",
+  "✗ RSS Blu Radio — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✓ YouTube @eltiempo — 0",
-  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
