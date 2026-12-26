@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:29:58.620Z",
+ "actualizado": "2026-12-26T07:45:28.125Z",
  "total": 70,
  "items": [
   {
@@ -339,14 +339,6 @@
    "r": "Radiografía de la UNP: escoltas contratados por semanas, cuatro uniones temporales y bastones y mulas a dedo &nbsp;&nbsp; CAMBIO Colombia"
   },
   {
-   "t": "Corte ordenó a la Unidad Nacional de Protección aplicar enfoque diferencial a líder social amenazado",
-   "u": "https://caracol.com.co/2026/12/16/corte-ordeno-a-la-unidad-nacional-de-proteccion-aplicar-enfoque-diferencial-a-lider-social-amenazado/",
-   "f": "Caracol Radio",
-   "d": "2026-12-16T08:00:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.QSFRIi_FRf60Ue9gIjU_gQ&pid=News",
-   "r": "Corte ordenó a la Unidad Nacional de Protección aplicar enfoque diferencial a líder social amenazado &nbsp;&nbsp; Caracol Radio"
-  },
-  {
    "t": "La vagabundería de la UNP: el presidente tiene toda la razón",
    "u": "https://www.semana.com/opinion/articulo/la-vagabunderia-de-la-unp-el-presidente-tiene-toda-la-razon/202607/",
    "f": "Revista Semana",
@@ -361,6 +353,14 @@
    "d": "2026-12-16T08:00:00.000Z",
    "img": "https://www.infobae.com/resizer/v2/CB3HSBRD4JGG7EZPTZ6HCIZ5LY.png?auth=ded56d6c56ffc7ea4be71bf0c7ad8f1817dbe8321f2a906a00f93c36189ae164&smart=true&width=1920&height=1080",
    "r": "El periodista Gonzalo Guillén, director de La Nueva Prensa, recuperará su esquema de seguridad: jueza ordenó a la UNP restituirlo &nbsp;&nbsp; Infobae"
+  },
+  {
+   "t": "Corte ordenó a la Unidad Nacional de Protección aplicar enfoque diferencial a líder social amenazado",
+   "u": "https://caracol.com.co/2026/12/16/corte-ordeno-a-la-unidad-nacional-de-proteccion-aplicar-enfoque-diferencial-a-lider-social-amenazado/",
+   "f": "Caracol Radio",
+   "d": "2026-12-16T08:00:00.000Z",
+   "img": "http://www.bing.com/th?id=ONUT.QSFRIi_FRf60Ue9gIjU_gQ&pid=News",
+   "r": "Corte ordenó a la Unidad Nacional de Protección aplicar enfoque diferencial a líder social amenazado &nbsp;&nbsp; Caracol Radio"
   },
   {
    "t": "Así gasta la UNP: nueve de cada diez pesos a dedo y escoltas contratados por días",
@@ -568,19 +568,19 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-23T01:29:54.538Z"
+   "d": "2026-12-23T07:45:23.272Z"
   },
   {
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-23T01:29:54.538Z"
+   "d": "2026-12-23T07:45:23.272Z"
   },
   {
    "id": "KYj8fOmpuH8",
    "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
    "canal": "CAMBIO",
-   "d": "2026-12-22T01:29:54.093Z"
+   "d": "2026-12-22T07:45:22.827Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,33 +644,33 @@
   }
  ],
  "diagnostico": [
+  "✓ RSS Infobae — 0",
   "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 6",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
-  "✓ RSS Infobae — 0",
-  "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP viáticos — 1",
+  "✓ Bing Noticias: UNP escoltas viáticos — 7",
   "✓ RSS Semana — 0",
+  "✓ Google Noticias: UNP viáticos — 1",
+  "✗ YouTube @NoticiasCaracol — HTTP 503",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
   "✓ RSS El Espectador — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✗ RSS El Colombiano — HTTP 404",
   "✓ Google Noticias: UNP escoltas — 97",
-  "✓ YouTube @NoticiasRCN — 0",
+  "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
+  "✗ YouTube @NoticiasRCN — HTTP 503",
+  "✗ YouTube @RevistaSemana — HTTP 404",
   "✓ Google Noticias: UNP presupuesto — 12",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✗ RSS El Colombiano — HTTP 404",
-  "✗ YouTube @RevistaSemana — HTTP 404",
   "✓ Google Noticias: Alejandro Murcia UNP — 1",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 58",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ YouTube @eltiempo — 0",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 56",
+  "✗ YouTube @eltiempo — HTTP 503",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
-  "✓ YouTube @ElEspectador — 0",
   "✓ RSS El Tiempo — 0",
+  "✗ YouTube @ElEspectador — HTTP 503",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
-  "✓ YouTube @BluRadioCo — 0",
+  "✗ YouTube @BluRadioCo — HTTP 503",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
