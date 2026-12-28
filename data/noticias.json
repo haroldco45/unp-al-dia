@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T00:38:44.132Z",
+ "actualizado": "2026-12-28T07:45:22.262Z",
  "total": 70,
  "items": [
   {
@@ -515,14 +515,6 @@
    "r": "Alcalde de Pasto lleva tres años esperando un vehículo blindado de la UNP: denunció que debe movilizarse en un carro acondicionado &nbsp;&nbsp; El País"
   },
   {
-   "t": "Escoltas de la UNP protagonizaron riña en Chigorodó que dejó un muerto y un capturado ¿qué sucedió?",
-   "u": "https://h13n.com/chigorodo-antioquia-fallecido-ataque-rina/",
-   "f": "Hora 13 Noticias",
-   "d": "2026-12-11T13:30:47.000Z",
-   "img": "https://h13n.com/wp-content/uploads/2026/12/CANVA-SA-y-SF-2026-12-11T082545.004.png",
-   "r": "Escoltas de la UNP protagonizaron riña en Chigorodó que dejó un muerto y un capturado ¿qué sucedió? &nbsp;&nbsp; Hora 13 Noticias"
-  },
-  {
    "t": "Alcalde de Pasto se quejó de que la UNP no le ha adjudicado un vehículo blindado, a pesar de que lleva tres años solicitándolo por amenazas en su contra",
    "u": "https://www.infobae.com/colombia/2026/12/11/alcalde-de-pasto-se-quejo-de-que-la-unp-no-le-ha-adjudicado-un-vehiculo-blindado-a-pesar-de-que-lleva-tres-anos-solicitandolo-por-amenazas-en-su-contra/",
    "f": "Infobae",
@@ -537,6 +529,14 @@
    "d": "2026-12-11T08:00:00.000Z",
    "img": "https://www.infobae.com/resizer/v2/YOYU5PP4LNDTHFV7LXPFFT2XHM.jpg?auth=6c7c78a94eea138a365b97edbbe831fbf3442fa64c49d6fa476a81d73399dc59&smart=true&width=1024&height=512&quality=85",
    "r": "Atacaron y despojaron a dos escoltas de la personera de Argelia, Cauca: la Defensoría pidió investigar y reforzar su protección &nbsp;&nbsp; Infobae"
+  },
+  {
+   "t": "Escoltas de la UNP protagonizaron riña en Chigorodó que dejó un muerto y un capturado ¿qué sucedió?",
+   "u": "https://h13n.com/chigorodo-antioquia-fallecido-ataque-rina/",
+   "f": "Hora 13 Noticias",
+   "d": "2026-12-11T08:00:00.000Z",
+   "img": "https://h13n.com/wp-content/uploads/2026/12/CANVA-SA-y-SF-2026-12-11T082545.004.png",
+   "r": "Escoltas de la UNP protagonizaron riña en Chigorodó que dejó un muerto y un capturado ¿qué sucedió? &nbsp;&nbsp; Hora 13 Noticias"
   },
   {
    "t": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto",
@@ -568,19 +568,19 @@
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-25T00:38:39.998Z"
+   "d": "2026-12-25T07:45:19.223Z"
   },
   {
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-24T00:38:39.998Z"
+   "d": "2026-12-24T07:45:19.223Z"
   },
   {
    "id": "KYj8fOmpuH8",
    "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
    "canal": "CAMBIO",
-   "d": "2026-12-22T00:38:39.546Z"
+   "d": "2026-12-22T07:45:18.840Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,35 +644,35 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 11",
   "✓ RSS Infobae — 0",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 11",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ YouTube @NoticiasCaracol — 0",
+  "✓ Bing Noticias: UNP escoltas viáticos — 7",
+  "✗ YouTube @NoticiasCaracol — HTTP 503",
   "✓ RSS Semana — 0",
   "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
   "✓ Google Noticias: UNP viáticos — 1",
   "✓ RSS El Espectador — 0",
   "✗ RSS El Colombiano — HTTP 404",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✓ Google Noticias: UNP escoltas — 94",
-  "✗ YouTube @RevistaSemana — HTTP 404",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ Google Noticias: UNP presupuesto — 13",
-  "✓ Google Noticias: Alejandro Murcia UNP — 1",
+  "✓ Google Noticias: UNP escoltas — 92",
+  "✗ YouTube @NoticiasRCN — HTTP 503",
+  "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ Google Noticias: UNP presupuesto — 12",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ YouTube @eltiempo — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
+  "✗ Google Noticias: Alejandro Murcia UNP — HTTP 429",
+  "✓ YouTube @eltiempo — 0",
   "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 53",
-  "✓ YouTube @ElEspectador — 0",
   "✗ RSS Blu Radio — HTTP 404",
-  "✓ YouTube @BluRadioCo — 0",
-  "✗ YouTube @NoticiasUno — HTTP 404",
-  "✗ YouTube @CambioColombia — HTTP 404",
+  "✗ YouTube @ElEspectador — HTTP 503",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
   "✗ RSS La FM — HTTP 404",
+  "✗ YouTube @BluRadioCo — HTTP 503",
+  "✗ YouTube @NoticiasUno — HTTP 404",
+  "✗ YouTube @CambioColombia — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 0 de 0",
   "✓ Fotos encontradas — 66 de 70"
  ]
