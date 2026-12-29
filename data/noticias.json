@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:36:47.649Z",
+ "actualizado": "2026-12-29T09:52:32.485Z",
  "total": 70,
  "items": [
   {
@@ -555,12 +555,12 @@
    "r": "Ataque a escoltas de la UNP en Argelia, Cauca, expone riesgos para defensores de derechos humanos en zonas de conflicto &nbsp;&nbsp; Pulzo"
   },
   {
-   "t": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia",
-   "u": "https://www.lapatria.com/sucesos/escolta-de-la-unp-natural-de-manizales-murio-tras-recibir-un-pisoton-durante-una-pelea-en",
-   "f": "La Patria",
+   "t": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado",
+   "u": "https://www.minuto30.com/escolta-de-la-unp-muerto-en-un-billar-de-chigorodo/1740227/",
+   "f": "Minuto30",
    "d": "2026-12-11T08:00:00.000Z",
-   "img": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/caldense%20muerto%20Chigorodo%20Antioquia%20UNP.jpeg?itok=O8qnyutL",
-   "r": "Escolta de la UNP natural de Manizales murió tras recibir un pisotón durante una pelea en Antioquia &nbsp;&nbsp; La Patria"
+   "img": "https://www.minuto30.com/og/463753.jpg?v=c2635995cc",
+   "r": "Pelearon por una cuenta en un billar: escolta de la UNP murió y su compañero está capturado &nbsp;&nbsp; Minuto30"
   }
  ],
  "videos": [
@@ -568,19 +568,19 @@
    "id": "-Lk1fbFz0dA",
    "t": "Intento de robo a camioneta de la UNP terminó en balacera: dos delincuentes fueron abatidos",
    "canal": "Noticias Caracol",
-   "d": "2026-12-27T18:36:43.005Z"
+   "d": "2026-12-28T09:52:29.407Z"
   },
   {
    "id": "w8NcewrOhJw",
    "t": "Abelardo De La Espriella anuncia cambios en la UNP: el 45 % de los escoltas serán veteranos",
    "canal": "Kienyke",
-   "d": "2026-12-24T18:36:43.005Z"
+   "d": "2026-12-25T09:52:29.407Z"
   },
   {
    "id": "KYj8fOmpuH8",
    "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
    "canal": "CAMBIO",
-   "d": "2026-12-22T18:36:42.475Z"
+   "d": "2026-12-22T09:52:28.964Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,35 +644,35 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
   "✓ RSS Infobae — 0",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
-  "✓ Bing Noticias: UNP escoltas viáticos — 8",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 10",
   "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ RSS Semana — 0",
+  "✓ Bing Noticias: UNP escoltas viáticos — 7",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
   "✓ Google Noticias: UNP viáticos — 1",
+  "✓ RSS Semana — 0",
+  "✓ YouTube @NoticiasCaracol — 0",
   "✓ RSS El Espectador — 0",
   "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: UNP escoltas — 67",
+  "✓ Google Noticias: UNP escoltas — 54",
   "✓ YouTube búsqueda: UNP escoltas — 2 de 20",
-  "✓ YouTube @NoticiasCaracol — 0",
-  "✓ Google Noticias: UNP presupuesto — 8",
+  "✓ Google Noticias: UNP presupuesto — 7",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
   "✓ Google Noticias: Alejandro Murcia UNP — 0",
   "✓ YouTube @NoticiasRCN — 0",
-  "✗ RSS Noticias Caracol — HTTP 404",
   "✗ YouTube @RevistaSemana — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 52",
-  "✗ RSS Blu Radio — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 50",
+  "✗ RSS Noticias Caracol — HTTP 404",
   "✓ YouTube @eltiempo — 0",
+  "✓ YouTube @ElEspectador — 0",
+  "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
   "✓ RSS El Tiempo — 0",
-  "✓ YouTube @ElEspectador — 0",
-  "✗ RSS Noticias RCN — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
+  "✗ RSS Noticias RCN — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
+  "✗ RSS La FM — HTTP 404",
   "✓ Enlaces reales de Google Noticias — 1 de 1",
   "✓ Fotos encontradas — 66 de 70"
  ]
