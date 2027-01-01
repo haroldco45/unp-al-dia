@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:28:41.436Z",
+ "actualizado": "2027-01-01T10:07:02.502Z",
  "total": 70,
  "items": [
   {
@@ -17,6 +17,14 @@
    "d": "2026-12-31T20:05:44.000Z",
    "img": "http://www.bing.com/th?id=ONUT.V4H9zBEDmWIKdZVdr850Cg&pid=News",
    "r": "Atentado a periodista en Arauca reaviva debate sobre protección y decisiones de la UNP en casos de alto riesgo &nbsp;&nbsp; Pulzo"
+  },
+  {
+   "t": "El tolimense Didier Blanco será el nuevo director de la Unidad Nacional de Protección",
+   "u": "https://enfoqueteve.com/el-tolimense-didier-blanco-sera-el-nuevo-director-de-la-unidad-nacional-de-proteccion/",
+   "f": "Enfoque TeVe",
+   "d": "2026-12-31T17:47:34.000Z",
+   "img": "https://i0.wp.com/enfoqueteve.com/wp-content/uploads/2026/07/Enfoque-TeVe-Didier-Blanco.jpg?resize=1000%2C600&ssl=1",
+   "r": "El tolimense Didier Blanco será el nuevo director de la Unidad Nacional de Protección &nbsp;&nbsp; Enfoque TeVe"
   },
   {
    "t": "Pedro Ordóñez, excontralor de Cali asesinado, había pedido reforzar su esquema de un solo escolta a UNP: 'Le dijeron que no era sujeto de seguridad'",
@@ -57,14 +65,6 @@
    "d": "2026-12-31T05:33:00.000Z",
    "img": "http://www.bing.com/th?id=ONUT.vbhpmHWKZUtS4Y0iNWwMVg&pid=News",
    "r": "La Defensoría del Pueblo pidió este miércoles al Gobierno colombiano revisar urgentemente los recortes a esquemas de protección, tras dos ataques recientes y una alerta que señala riesgos para líderes ..."
-  },
-  {
-   "t": "El tolimense Didier Blanco será el nuevo director de la Unidad Nacional de Protección",
-   "u": "https://enfoqueteve.com/el-tolimense-didier-blanco-sera-el-nuevo-director-de-la-unidad-nacional-de-proteccion/",
-   "f": "Enfoque TeVe",
-   "d": "2026-12-31T05:14:25.000Z",
-   "img": "https://i0.wp.com/enfoqueteve.com/wp-content/uploads/2026/07/Enfoque-TeVe-Didier-Blanco.jpg?resize=1000%2C600&ssl=1",
-   "r": "El tolimense Didier Blanco será el nuevo director de la Unidad Nacional de Protección &nbsp;&nbsp; Enfoque TeVe"
   },
   {
    "t": "JEP ordenó a la UNP restablecer el esquema de seguridad de la directora de la Fundación Nydia Erika Bautista",
@@ -403,6 +403,14 @@
    "r": "FLIP exige explicaciones a la UNP por reducción del esquema de seguridad de periodista atacado en Arauca &nbsp;&nbsp; Chica Noticias"
   },
   {
+   "t": "Defensoría cuestionó reducción del esquema de protección del periodista José Antonio Hurtado Zocadagüi, víctima de un atentado en Arauca",
+   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPR2FqOWRFWE9RMHRxc05TeXU4cERIbHdZLUswRHdGbV9aNDdDa2xSN1NjUmY5NEk5Sk9aZndOTDhRN0JJbmR5NmRCTDEyRUh2Ui1LWDFqNWxvakxxNFREcVRrLTlaTVl1MGdnNkI0eUZGWGE3c2p2ZE9sWE1Za1NLelNHYkxSNWFNUHVkbGVzMUU2SGVhdTNwVHh0Q0w3NVFvZ3NQbl82TFJjQVNvQUstWjh1SEZxS2doWFl0dDczQ2ZQR3BrOVQyMEJVX0NNWXpyVE9qNXZxM2NRay1jd290ZmloYmJvUjRpWTVqbFl3OGFSSFRVQmpzRHBwNTE2LU01QWlqZlJlNDA5YjVT0gGnAkFVX3lxTFBpZTlrTE5VeWpNTi1iUFJld291WEdLRHpKYVpqLVExSFBjUjVXYWdaV0RlaFMtWkNZbzhfY1hrRks4RVdVWFhPYVZ1RGdQNUhQVWNGUnZHTmItZ2VJWEFWWUw4bE1RbzNLTWdON1pYbVdYMDVQWXhYTmJQR29taHRjUmo2Ump1SlNiVDVlRDIwcnN5dDI4WGo3elk5Sm8xdFVBa1cwRC1ONDFBTEwyMXNST0FjTDRrRHdVWmJhblFlX1lOQ0pJOGp3cWVhaWNzVmd3dzM4WE45UmZpYm1semExajItODZqVTJLSTNpRmFMUTdCX3NYclJwQzVTcUZlbnVZLWxwcTRsWkRJUTdVdF9YQ3BkWHJSUlpqRTlCQ2xMYlkxTi1TWHM?oc=5",
+   "f": "Infobae",
+   "d": "2026-12-29T17:41:00.000Z",
+   "img": "",
+   "r": "Defensoría cuestionó reducción del esquema de protección del periodista José Antonio Hurtado Zocadagüi, víctima de un atentado en Arauca &nbsp;&nbsp; Infobae"
+  },
+  {
    "t": "Pevipaz pide investigar reducción del esquema de protección del periodista atacado en Arauca",
    "u": "https://www.elheraldo.co/colombia/2026/12/29/pevipaz-pide-investigar-reduccion-del-esquema-de-proteccion-del-periodista-atacado-en-arauca/",
    "f": "ELHERALDO.CO",
@@ -547,20 +555,12 @@
    "r": "Escoltas de la UNP repelieron un robo en Barrancabermeja: un presunto ladrón murió y otro quedó capturado &nbsp;&nbsp; Minuto30"
   },
   {
-   "t": "Colombia – Seguridad y escolta de personas en situación de riesgo",
-   "u": "https://www.diariojuridico.com/colombia-seguridad-y-escolta-de-personas-en-situacion-de-riesgo/",
-   "f": "",
-   "d": "2026-12-27T04:37:00.000Z",
-   "img": "http://www.bing.com/th?id=ONUT.6QMqPCA0W2j4CTiwkr4Tew&pid=News",
-   "r": "La Unidad Nacional de Protección (UNP) es una entidad gubernamental de Colombia adscrita al Ministerio del Interior, encargada de brindar servicios de seguridad y escolta en todo el país a personas y ..."
-  },
-  {
-   "t": "Álex Flórez compartió resultado de examen toxicológico luego de que activista lo señaló de conducir camioneta de la UNP bajo el efecto de sustancias y alcohol: “Estaba trabado”",
-   "u": "https://www.infobae.com/colombia/2026/12/26/alex-florez-compartio-resultado-de-examen-toxicologico-luego-de-que-activista-lo-senalo-de-conducir-camioneta-de-la-unp-bajo-el-efecto-de-sustancias-y-alcohol-estaba-trabado/",
-   "f": "Infobae",
-   "d": "2026-12-26T19:12:10.000Z",
-   "img": "https://www.infobae.com/resizer/v2/BOLJMCSH2VDUFFD74AXZY727MA.png?auth=57607a9e0a6bd2ab37ec517f13c6168a7b7c13f21f1989ae38696439397c4b0b&smart=true&width=1890&height=1063",
-   "r": "Santiago Alvarán retó al senador del Pacto Histórico luego de que señaló en un video que se encontró al congresista en un elevador en un conjunto residencial en el que vive un amigo suyo, y comentó que no solo estaba “borracho” y que habría entrado con un fuer"
+   "t": "Hollman Morris se queda sin esquema de seguridad, aun con medidas de protección de la CIDH",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWxIZWtuY1F5RkIxRV82cFhfZ09vTzg2aXdaUTBCOWp5enU3SHFMZjQ4Zmt4TXYtYm0xMWFTUFN3UVpvdld2LVI4aXM5NnFlMDlFQU9jaE1YSG80V09kLUtuY3c2TDNlVWx6Y3d4dUFRX0dHSGhLd1NQSUV3eERwOVItTV9hU2FzSDJkcUtTb0FJSGxLV1o3ZkJ3T1RCZ2ZibUdaaXpBTkxfZTVYY19BS18yYjMxU0pWcmY3aGJQQ2E?oc=5",
+   "f": "Minuto30",
+   "d": "2026-12-28T19:03:00.000Z",
+   "img": "",
+   "r": "Hollman Morris se queda sin esquema de seguridad, aun con medidas de protección de la CIDH &nbsp;&nbsp; Minuto30"
   }
  ],
  "videos": [
@@ -587,7 +587,7 @@
    "id": "KYj8fOmpuH8",
    "t": "Así gasta la UNP: nueve de cada diez pesos, a dedo",
    "canal": "CAMBIO",
-   "d": "2026-12-22T02:28:36.694Z"
+   "d": "2026-12-22T10:06:58.553Z"
   },
   {
    "id": "TMh7mnhqKXM",
@@ -644,36 +644,36 @@
   }
  ],
  "diagnostico": [
-  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 12",
   "✓ RSS Infobae — 1",
-  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
-  "✓ Bing Noticias: UNP escoltas viáticos — 9",
+  "✓ Bing Noticias: Unidad Nacional de Protección Colombia — 12",
   "✓ RSS Semana — 0",
+  "✓ RSS El Espectador — 0",
+  "✓ Google Noticias: \"Unidad Nacional de Protección\" — 100",
+  "✓ Bing Noticias: UNP escoltas viáticos — 8",
+  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
   "✓ Google Noticias: UNP viáticos — 1",
   "✓ YouTube @NoticiasCaracol — 0",
-  "✓ YouTube búsqueda: UNP Unidad Nacional de Protección — 1 de 20",
-  "✓ Google Noticias: UNP escoltas — 74",
-  "✓ Google Noticias: UNP presupuesto — 11",
-  "✓ RSS El Espectador — 0",
-  "✓ YouTube búsqueda: UNP escoltas — 0 de 20",
-  "✓ YouTube @NoticiasRCN — 0",
-  "✗ YouTube @RevistaSemana — HTTP 404",
   "✗ RSS El Colombiano — HTTP 404",
-  "✓ Google Noticias: Alejandro Murcia UNP — 0",
+  "✓ Google Noticias: UNP escoltas — 73",
+  "✓ YouTube búsqueda: UNP escoltas — 0 de 20",
+  "✓ Google Noticias: UNP presupuesto — 10",
   "✓ YouTube búsqueda: UNP viáticos Murcia — 0 de 0",
-  "✓ YouTube @eltiempo — 0",
+  "✓ Google Noticias: Alejandro Murcia UNP — 0",
+  "✓ YouTube @NoticiasRCN — 0",
   "✗ RSS Noticias Caracol — HTTP 404",
-  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 65",
-  "✓ YouTube @ElEspectador — 0",
+  "✗ YouTube @RevistaSemana — HTTP 404",
+  "✓ Google Noticias: UNP Contraloría OR Procuraduría OR Fiscalía — 64",
   "✗ RSS Blu Radio — HTTP 404",
   "✓ RSS Pulzo — 0",
+  "✓ YouTube @eltiempo — 0",
   "✓ RSS El Tiempo — 0",
   "✗ RSS Noticias RCN — HTTP 404",
+  "✗ RSS La FM — HTTP 404",
+  "✓ YouTube @ElEspectador — 0",
   "✓ YouTube @BluRadioCo — 0",
   "✗ YouTube @NoticiasUno — HTTP 404",
   "✗ YouTube @CambioColombia — HTTP 404",
-  "✗ RSS La FM — HTTP 404",
-  "✓ Enlaces reales de Google Noticias — 1 de 1",
-  "✓ Fotos encontradas — 69 de 70"
+  "✗ Enlaces reales de Google Noticias — 0 de 2",
+  "✓ Fotos encontradas — 67 de 70"
  ]
 }
